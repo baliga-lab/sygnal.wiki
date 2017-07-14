@@ -3,7 +3,7 @@ SYGNAL is designed to be used a follow up to a cMonkey<sub>2</sub> analysis for 
 
 ### SYGNAL dependencies
 #### Python
-SYGNAL uses the multiprocessing capability of Python to speed up all the different computations required, and as such makes use of the `multiprocessing` module which is available in Python 2.7 and greater (https://www.python.org/downloads/). Thus SYGNAL requires installation of Python 2.7 or a greater from version 2 series, although at this time we have not tested SYGNAL works with Python version 3.
+SYGNAL uses the multiprocessing capability of Python to speed up all the different computations required, and as such makes use of the `multiprocessing` module which is available in Python 2.7 and greater (https://www.python.org/downloads/). SYGNAL has been developed and tested to work with Python 2.7.x and Python 3.x.
 
 #### R
 In addition SYGNAL requires the installation of `rpy2` which can be found at (http://rpy2.bitbucket.org/). Each version of `rpy2` requires the installation of a specific version of the statistical package R. Please install the corresponding version of R (https://cran.r-project.org/).
